@@ -1,0 +1,35 @@
+[project]
+name = "document-qa-rag"
+version = "0.1.0"
+description = "A local document question-answering application using retrieval-augmented generation."
+readme = "README.md"
+authors = [
+    { name = "Marina Andersen", email = "72156348+MarinaAndersen1371@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ollama>=0.6.3",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "pymupdf>=2.1",
+    "python-docx>=1.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.build-backend]
+module-name = "document_qa"
+module-root = "src"

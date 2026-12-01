@@ -1,0 +1,47 @@
+NORTHSTAR TECHNOLOGIES
+IT SECURITY POLICY
+Version 1.0
+
+1. Password Requirements
+
+All employee passwords must contain at least 14 characters.
+
+Passwords must include uppercase letters, lowercase letters,
+numbers, and special characters.
+
+Passwords must be changed every 180 days.
+
+Employees must never share their passwords with colleagues
+or external parties.
+
+2. Multi-Factor Authentication
+
+Multi-factor authentication (MFA) is mandatory for all
+company systems accessible outside the corporate network.
+
+3. Data Classification
+
+Company information is classified into three categories:
+
+- Public: Information approved for public distribution.
+- Internal: Information intended only for company employees.
+- Confidential: Sensitive business, customer, or employee data.
+
+Confidential information must only be accessible to
+authorized employees.
+
+4. Security Incidents
+
+Suspected security incidents must be reported immediately
+to the IT Security Team.
+
+Employees must not attempt to investigate or resolve
+major security incidents independently.
+
+5. Backup Policy
+
+Critical business data is backed up every 24 hours.
+
+Backups are retained for 30 days.
+
+The IT Operations Team performs monthly backup restoration tests.
