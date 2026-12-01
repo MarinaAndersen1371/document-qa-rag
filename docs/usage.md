@@ -20,7 +20,7 @@ The application uses two local Ollama models:
 Clone the repository and navigate to the project directory:
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/MarinaAndersen1371/document-qa-rag.git
 cd document-qa-rag
 ```
 
